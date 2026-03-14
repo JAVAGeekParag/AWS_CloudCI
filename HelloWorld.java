@@ -7,5 +7,6 @@ public class HelloWorld {
         System.out.println("4. EC2 instances can be spun up in minutes and scaled automatically with Auto Scaling.");
         System.out.println("5. AWS S3 is designed for 99.999999999% (11 9's) of durability.");
          System.out.println("6. Project By Parag lalwani");
+         System.out.println("6. Project By Teje");
     }
 }
