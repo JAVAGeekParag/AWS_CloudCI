@@ -6,5 +6,6 @@ public class HelloWorld {
         System.out.println("3. AWS offers 250+ fully featured services including compute, storage, and AI.");
         System.out.println("4. EC2 instances can be spun up in minutes and scaled automatically with Auto Scaling.");
         System.out.println("5. AWS S3 is designed for 99.999999999% (11 9's) of durability.");
+         System.out.println("6. Project By Parag lalwani");
     }
 }
